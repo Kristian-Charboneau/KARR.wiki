@@ -20,7 +20,7 @@ newpage = (r'"\\\newpage"')  # The Pandoc code for adding a page separator
 # cat md files
 print("catting files")
 # Create a temp title page so the Pandoc "/newpage" control code can be added
-os.system("cp ./TitlePage.md ./TitlePageTemp.md; echo {} >> ./TitlePageTemp.md".format(newpage))
+os.system("cp ./TitlePage ./TitlePageTemp.md; echo {} >> ./TitlePageTemp.md".format(newpage))
 os.system("cat ./TitlePageTemp.md ./Electronics.md ./Frame.md ./Thrust.md ./Research.md > ./temp.md")
 
 # convert result to pdf
