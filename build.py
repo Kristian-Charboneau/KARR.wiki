@@ -21,11 +21,12 @@ newpage = (r'"\\\newpage"')  # The Pandoc code for adding a page separator
 print("catting files")
 # Create a temp title page so the Pandoc "/newpage" control code can be added
 os.system("cp ./TitlePage ./TitlePageTemp.md; echo {} >> ./TitlePageTemp.md".format(newpage))
+os.system('echo "\n" >> ./TitlePageTemp.md')
 os.system("cat ./TitlePageTemp.md ./Electronics.md ./Frame.md ./Thrust.md ./Research.md > ./temp.md")
 
 # convert result to pdf
 print("running pandoc")
-os.system("pandoc -V geometry:margin=.5in temp.md --latex-engine=xelatex -o TechnicalReportTemp.pdf")
+os.system("pandoc -V geometry:margin=.5in -V fontsize=12pt -V mainfont='Arial' temp.md --latex-engine=xelatex -o TechnicalReportTemp.pdf")
 
 # convert partslist to pdf
 print("Running libreoffice")
