@@ -23,10 +23,7 @@ newpage = (r'"\\\newpage"')  # The Pandoc code for adding a page separator
 
 # cat md files
 print("catting files")
-# Create a temp title page so the Pandoc "/newpage" control code can be added
-os.system("cp ./TitlePage ./TitlePageTemp.md; echo {} >> ./TitlePageTemp.md".format(newpage))
-os.system('echo "\n" >> ./TitlePageTemp.md')
-os.system("cat ./TitlePageTemp.md ./Electronics.md ./Frame.md ./Thrust.md ./Research.md > ./temp.md")
+os.system("cat ./Electronics.md ./Frame.md ./Thrust.md ./Research.md > ./temp.md")
 
 # convert result to pdf
 print("running pandoc")
@@ -38,14 +35,14 @@ os.system("wget https://github.com/Kristian-Charboneau/KARR/raw/master/Documenta
 # convert partslist to pdf
 print("Running libreoffice")
 if mode == 'mac':
-    os.system("/Applications/LibreOffice.app/Contents/MacOS/soffice --headless --convert-to pdf ./parts_list.ods")
+    os.system("/Applications/LibreOffice.app/Contents/MacOS/soffice --headless --convert-to pdf ./parts_list.ods ./TitlePage.odt")
 else: # assume system is linux and has libreoffice installed
-    os.system("libreoffice --headless --convert-to pdf ./parts_list.ods")
+    os.system("libreoffice --headless --convert-to pdf ./parts_list.ods /TitlePage.odt")
 
 # Merge main pdf and partslist pdf
 print("running pdftk")
-os.system("pdftk ./TechnicalReportTemp.pdf ./parts_list.pdf cat output TechnicalReport.pdf")
+os.system("pdftk ./TitlePage.pdf ./TechnicalReportTemp.pdf ./parts_list.pdf cat output TechnicalReport.pdf")
 
 # cleanup by removing temporary files
 print("cleaning up")
-os.system("rm ./temp.md ./TechnicalReportTemp.pdf ./TitlePageTemp.md ./parts_list.ods ./parts_list.pdf")
+os.system("rm ./temp.md ./TechnicalReportTemp.pdf ./parts_list.ods ./parts_list.pdf ./TitlePage.pdf")
