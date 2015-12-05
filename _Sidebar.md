@@ -5,3 +5,9 @@
 * [Thrust](https://github.com/Kristian-Charboneau/KARR/wiki/Thrust)
 
 * [Electronics](https://github.com/Kristian-Charboneau/KARR/wiki/Electronics)
+
+    * [Main Compartment Electronics](https://github.com/Kristian-Charboneau/KARR/wiki/Main-Compartment-Electronics)
+
+    * [Battery Compartment Electronics](https://github.com/Kristian-Charboneau/KARR/wiki/Battery-Compartment-Electronics)
+
+* [Camera](https://github.com/Kristian-Charboneau/KARR/wiki/Camera)
