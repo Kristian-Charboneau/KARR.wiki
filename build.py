@@ -23,7 +23,9 @@ newpage = (r'"\\\newpage"')  # The Pandoc code for adding a page separator
 
 # cat md files
 print("catting files")
-os.system("cat ./Electronics.md ./Frame.md ./Thrust.md ./Research.md > ./temp.md")
+files = "./Frame.md ./Thrust.md ./Electronics.md Main-Compartment-Electronics.md "
+files += "Battery-Compartment-Electronics.md ./Camera.md Tether.md Operator-Controls.md ./Research.md > ./temp.md"
+os.system("cat {}".format(files))
 
 # convert result to pdf
 print("running pandoc")
