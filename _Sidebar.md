@@ -6,9 +6,9 @@
 
 * [Electronics](https://github.com/Kristian-Charboneau/KARR/wiki/Electronics)
 
-    * [Main Electronics Compartment](https://github.com/Kristian-Charboneau/KARR/wiki/Main-Compartment-Electronics)
+    * [Main Electronics Compartment](https://github.com/Kristian-Charboneau/KARR/wiki/Main-Electronics-Compartment)
 
-    * [Battery Compartment](https://github.com/Kristian-Charboneau/KARR/wiki/Battery-Compartment-Electronics)
+    * [Battery Compartment](https://github.com/Kristian-Charboneau/KARR/wiki/Battery-Compartment)
 
 * [Camera](https://github.com/Kristian-Charboneau/KARR/wiki/Camera)
 
