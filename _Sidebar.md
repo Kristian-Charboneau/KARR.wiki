@@ -12,8 +12,8 @@
 
 * [Camera](https://github.com/Kristian-Charboneau/KARR/wiki/Camera)
 
-* [Research](https://github.com/Kristian-Charboneau/KARR/wiki/Research)
-
 * [Tether](https://github.com/Kristian-Charboneau/KARR/wiki/Tether)
 
 * [Operator Controls](https://github.com/Kristian-Charboneau/KARR/wiki/Operator-Controls)
+
+* [Research](https://github.com/Kristian-Charboneau/KARR/wiki/Research)
