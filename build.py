@@ -31,7 +31,7 @@ os.system("pandoc -V geometry:margin=.5in -V fontsize=12pt -V mainfont='Arial' t
 
 # get parts_list from github
 print("Downloading Parts List ")
-os.system("wget https://github.com/Kristian-Charboneau/KARR/raw/master/Documentation/parts_list.ods")
+os.system("curl https://raw.githubusercontent.com/Kristian-Charboneau/KARR/master/Documentation/parts_list.ods > ./parts_list.ods")
 # convert partslist to pdf
 print("Running libreoffice")
 if mode == 'mac':
@@ -45,4 +45,4 @@ os.system("pdftk ./TitlePage.pdf ./TechnicalReportTemp.pdf ./parts_list.pdf cat 
 
 # cleanup by removing temporary files
 print("cleaning up")
-os.system("rm ./temp.md ./TechnicalReportTemp.pdf ./parts_list.ods ./parts_list.pdf ./TitlePage.pdf")
+os.system("rm ./temp.md ./TechnicalReportTemp.pdf ./parts_list.pdf ./TitlePage.pdf")
