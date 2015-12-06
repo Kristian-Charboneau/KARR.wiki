@@ -23,13 +23,13 @@ newpage = (r'"\\\newpage"')  # The Pandoc code for adding a page separator
 
 # cat md files
 print("catting files")
-files = "./Frame.md ./Thrust.md ./Electronics.md Main-Compartment-Electronics.md "
-files += "Battery-Compartment-Electronics.md ./Camera.md Tether.md Operator-Controls.md ./Research.md > ./temp.md"
+files = "./Frame.md ./Thrust.md ./Electronics.md Main-Electronics-Compartment.md "
+files += "Battery-Compartment.md ./Camera.md Tether.md Operator-Controls.md ./Research.md > ./temp.md"
 os.system("cat {}".format(files))
 
 # convert result to pdf
 print("running pandoc")
-os.system("pandoc -V geometry:margin=.5in -V fontsize=12pt -V mainfont='Arial' temp.md --latex-engine=xelatex -o TechnicalReportTemp.pdf")
+os.system("pandoc -V geometry:margin=.5in -V fontsize=12pt -V mainfont='Arial' -V indent -V toc -V linestretch=1.5 temp.md --latex-engine=xelatex -o TechnicalReportTemp.pdf")
 
 # get parts_list from github
 print("Downloading Parts List ")

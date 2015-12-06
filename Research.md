@@ -2,13 +2,13 @@
 
 This a collection of resources I have used in the development of KARR. Organized by catagory.
 
-## Electronics
+- Electronics
 
-## Python
+- Python
 
-## Tutorials
+- Tutorials
 
-## Other ROVs
+- Other ROVs
 
-## Misc
+- Misc
 
