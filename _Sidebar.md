@@ -11,3 +11,5 @@
     * [Battery Compartment Electronics](https://github.com/Kristian-Charboneau/KARR/wiki/Battery-Compartment-Electronics)
 
 * [Camera](https://github.com/Kristian-Charboneau/KARR/wiki/Camera)
+
+* [Research](https://github.com/Kristian-Charboneau/KARR/wiki/Research)
