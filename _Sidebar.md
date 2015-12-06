@@ -2,6 +2,8 @@
 
 * [Frame](https://github.com/Kristian-Charboneau/KARR/wiki/Frame)
 
+* [Water Tight Containers](https://github.com/Kristian-Charboneau/KARR/wiki/Water-Tight-Containers)
+
 * [Thrust](https://github.com/Kristian-Charboneau/KARR/wiki/Thrust)
 
 * [Electronics](https://github.com/Kristian-Charboneau/KARR/wiki/Electronics)
