@@ -1,2 +1,4 @@
 # Water Tight Containers (WTC)
 
+KARR uses two 4 inch series watertight enclosures from bluerobotics.com. These are available in kit form, allowing you to pick from a number of end-cap styles and specify a custom tube length. I chose the standard length tube with a clear end-cap and 10-hole aluminum end cap for both enclosures. The design is similar to what I originally wanted to build,  however, lacking access to a lathe I decided to try a different design WTC. This WTC would have been made out of aluminum, and instead of using end-caps that fit inside the tube, with o-rings for sealing, would have used a flat end-cap bolted to a flange on each end. A few weeks into the build (after I had started the original frame) I came across these Blue Robotics enclosures. Since they were simiar to what I had wanted in the first place and probably more reliable than what I was working on, I decided to use these instead.
+
