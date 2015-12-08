@@ -14,8 +14,9 @@ This a collection of resources I have used in the development of KARR. Organized
  - https://wiki.python.org/moin/UdpCommunication
  - http://stackoverflow.com/questions/15396628/sending-strings-between-to-python-scripts-using-subprocess-pipes
 
-- Propeller
+- Propeller Chip
  - http://learn.pimoroni.com/tutorial/propeller-hat/propeller-ide-getting-started
+ - https://www.parallax.com/sites/default/files/downloads/P8X32A-Web-PropellerManual-v1.2.pdf
 
 - Tutorials
  - http://docs.bluerobotics.com/watertight-enclosures/
