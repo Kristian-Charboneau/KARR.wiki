@@ -29,7 +29,7 @@ os.system("cat {}".format(files))
 
 # convert result to pdf
 print("running pandoc")
-os.system("pandoc -V geometry:margin=.5in -V fontsize=12pt -V mainfont='Arial' -V indent -V toc -V linestretch=1.5 temp.md --latex-engine=xelatex -o TechnicalReportTemp.pdf")
+os.system("pandoc --template=mytemplate.latex -V geometry:margin=.5in -V fontsize=12pt -V mainfont='Arial' -V indent -V toc -V linestretch=1.5 temp.md --latex-engine=xelatex -o TechnicalReportTemp.pdf")
 
 # get parts_list from github
 print("Downloading Parts List ")
