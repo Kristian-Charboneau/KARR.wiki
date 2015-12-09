@@ -9,4 +9,6 @@ Image from bluerobotics.com
 ![](https://www.bluerobotics.com/wp-content/uploads/2015/08/pottedrender.png)
 Image from bluerobotics.com
 
+![](https://github.com/Kristian-Charboneau/KARR/raw/master/Documentation/Images/InsideTheEndCap.jpg)
+
 Blue Robotics also sells a solution for cable entry. Called "cable penetrators", these are basically a hollowed out bolt with an o-ring between the end-cap and the bolt head. Marine epoxy is used to seal the wire(s). These offer a semi-removable solution, as the bolt can easily be removed from the end-cap, however the wire can't be easily removed from the bolt. 
