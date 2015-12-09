@@ -1,5 +1,5 @@
 # Frame
-KARR's current frame is made out of 1/2" PVC pipe. Originally the frame was going to be made out of aluminum, however due to changing the water tight container design the original frame (already partially built) wasn't the correct size. There were two main factors for using PVC instead of aluminum for the new frame. The first was design. By using PVC tube instead of square or flat aluminum (what I had easy access to) the frame itself could support the WTC's without any other brackets or hardware. The second factor was cost, as PVC is much cheaper than aluminum.
+KARR's current frame is made out of 1/2" PVC pipe. Originally the frame was going to be made out of aluminum, however due to changing the water tight container design the original frame (already partially built) wasn't the correct size. There were two main factors for using PVC instead of aluminum for the new frame. The first was design. By using PVC tube instead of square or flat aluminum (what I had easy access to) the frame itself could support the WTC's without any other brackets or hardware. The second factor was cost, as PVC is much cheaper than aluminum. The PVC is painted with Rustoleum 2-in-1 (paint and primer) grey spray-paint.
 
 ![Frame](https://github.com/Kristian-Charboneau/KARR/raw/master/Documentation/Images/AngleView.jpg)
 
