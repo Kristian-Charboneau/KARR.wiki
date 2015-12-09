@@ -3,6 +3,8 @@
 
 [[images/OriginalDesign.jpg]]
 
+![Actual Design](https://github.com/Kristian-Charboneau/KARR/raw/master/Documentation/Images/FrontView.jpg)
+
 KARR is an underwater remotely operated vehicle (rov).
 
 The main repository (KARR) contains all of the design files and source code for the project.
