@@ -5,3 +5,4 @@ The main electronics compartment contains the Propeller micro-controller, orient
 ![](https://github.com/Kristian-Charboneau/KARR/raw/master/Documentation/Images/Main%20Electronics.jpg)
 
 Three 3-Watt leds are used for illumination, supplementing the camera's built-in lights. A variable output step-down voltage regulator is used to power the leds. This allows for manual dimming using the regulator's built in potentiometer that governs the voltage output.
+

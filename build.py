@@ -23,7 +23,7 @@ newpage = (r'"\\\newpage"')  # The Pandoc code for adding a page separator
 
 # cat md files
 print("catting files")
-files = "./Frame.md ./Thrust.md ./Electronics.md Main-Electronics-Compartment.md "
+files = "./Frame.md ./Water-Tight-Containers.md ./Thrust.md ./Electronics.md Main-Electronics-Compartment.md "
 files += "Battery-Compartment.md ./Camera.md Tether.md Operator-Controls.md ./Research.md > ./temp.md"
 os.system("cat {}".format(files))
 

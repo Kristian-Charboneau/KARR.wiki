@@ -7,3 +7,4 @@ The thrusters are made from inexpensive bilge pumps. While less efficient and ro
 ![Motor](https://github.com/Kristian-Charboneau/KARR/raw/master/Documentation/Images/Motor.jpg)
 
 Due to the mechanical seal of the bilge pumps the reliability over time and at depths larger than in a swimming pool or small lake doesn't seem to be that great. In that case a more robust thruster would be ideal. However, because this is a hobby project with limited funds and no need for operating in anything deeper than a small lake this thruster system should be adequate.
+
